@@ -1,8 +1,8 @@
 # GBTSM source implementation
 
 This repository contains the OpenFOAM source files used to implement the Gradient-Based
-Thermal Stratification Model (GBTSM) correction for the coefficient \(C_{\varepsilon3}\)
-in the \(k\)-\(\varepsilon\) turbulence model.
+Thermal Stratification Model (GBTSM) correction for the coefficient Cε3 in the k-ε
+turbulence model.
 
 ## Files
 
