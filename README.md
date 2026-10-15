@@ -73,14 +73,4 @@ The library name must match the output configured in `Make/files`. **Compilation
 - `beta`, `Cp`, `Prt` and `kappa` have the shown defaults in the supplied C++ source. `writeDiagnostics` is optional.
 - The `type` entry and matching coefficient block are **`gbtsm`** and **`gbtsmCoeffs`**; the former names `myNewBuoyancyTurbSource` and `myNewBuoyancyTurbSourceCoeffs` are no longer valid after renaming the class.
 
-## Reproducibility and validation status
 
-These files were structurally renamed from `myNewBuoyancyTurbSource` to `gbtsm`. The renaming did not intentionally change the equations, source-term assembly, defaults or calibration parameters.
-
-**Important:** This version has not yet been compiled and tested in the target OpenFOAM installation after renaming. The consistency of the implicit epsilon source with the $C_{\varepsilon1}$ factor in the submitted manuscript also remains to be checked against the exact executable used for the reported simulations. Do not describe this renamed package as numerically validated until those checks are complete.
-
-For a reproducible release, include the tested OpenFOAM version, `Make/files`, `Make/options`, and a minimal verified example case.
-
-## Research
-
-For the theoretical formulation, calibration and validation results, see the corresponding GBTSM manuscript and dissertation.
